@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>TODO-приложение</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h1>Список задач</h1>
+
+<div class="inputBlock">
+<input type="text" id="taskInput" maxlength="250" placeholder="Введите задачу">
+<button id="addButton">Добавить</button>
+</div>
+
+<div class="controlBlock">
+<label>
+<input type="checkbox" id="selectAll">
+Выбрать все
+</label>
+<button id="deleteCompletedButton">Удалить выполненные</button>
+</div>
+
+<div class="tabs">
+<button class="tab active" data-filter="all">
+Все (<span id="countAll">0</span>)
+</button>
+<button class="tab" data-filter="active">
+Активные (<span id="countActive">0</span>)
+</button>
+<button class="tab" data-filter="completed">
+Завершённые (<span id="countCompleted">0</span>)
+</button>
+</div>
+
+<ul id="taskList"></ul>
+
+<div class="pagination">
+<button id="previousPageButton">Назад</button>
+<span id="pageInfo"></span>
+<button id="nextPageButton">Вперёд</button>
+</div>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
